@@ -1,15 +1,6 @@
 # leap_sample_gem
 Updated: 8/12/2016
 
-## PREREQUISITES
-* open-uri gem
-
-## USAGE
-This API searches libraries from your address.  
-* search_library(address:, calilapp_key:)   
- * parameter: address, a API key for http://calil.jp   
- * return: library lists if found
-
 ## Description
 This gem calls the following Open API   
 
@@ -20,3 +11,12 @@ This gem calls the following Open API
 - カーリル図書館　API
  - https://calil.jp/doc/api.html
  - geocode から近隣の図書館を検索
+
+## PREREQUISITES
+* open-uri gem
+
+## USAGE
+This API searches libraries from your address.  
+* search_library(address:, calilapp_key:)   
+ * parameter: address, a API key for http://calil.jp   
+ * return: library lists if found
